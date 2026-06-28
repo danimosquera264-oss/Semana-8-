@@ -1,0 +1,6 @@
+Qué información muestra cada comando.
+uname -a:Linux codespaces-2d3c76 6.8.0-1052-azure #58~22.04.1-Ubuntu SMP Thu Mar 26 05:02:21 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+
+whoami: Codespaces 
+Por qué es útil conocer información del sistema cuando se administra un servidor.
+Conocer la información del sistema es útil al administrar un servidor porque permite verificar el estado del hardware y del sistema operativo, detectar problemas de rendimiento, controlar el uso de recursos, mantener la seguridad mediante actualizaciones y realizar un mantenimiento adecuado para garantizar un funcionamiento estable y eficiente.

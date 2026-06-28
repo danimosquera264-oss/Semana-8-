@@ -1,0 +1,4 @@
+practicas basicas de seguridad digital
+Usar contraseñas seguras y únicas
+Mantener el sistema y las aplicaciones actualizadas
+No abrir enlaces ni archivos de origen desconocido,
